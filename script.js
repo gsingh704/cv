@@ -33,7 +33,6 @@ fetch('en.json')
                 <h1 class="glitch" data-text="${header.name}">${header.name}</h1>
                 <p>${header.headline}</p>
                 <a class="nowrap" href="mailto:${header.email}">${header.email}</a> | 
-                <a href="tel:${header.phone}" class="nowrap">${header.phone}</a> | 
                 <span class="nowrap">${header.location}</span>
                 <p class="links">
                     ${header.links.map(link => `<a href="${link.href}" target="_blank">${link.label}</a>`).join('')}
